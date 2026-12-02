@@ -1,6 +1,8 @@
 # MFEM: A Finite Element Library
 
-MFEM is an open-source C++ library for finite element discretizations, developed mainly at Lawrence Livermore National Laboratory (LLNL). It is released under the BSD-3-Clause license. Its name stands for "Modular Finite Element Methods." The library is designed for high-order methods, scalable parallel computing, and, more recently, GPU-accelerated computation on exascale-class machines. It is used both as a research platform for new discretization methods and as the foundation for production simulation codes in electromagnetics, fluid dynamics, solid mechanics, and related fields.
+[MFEM](https://mfem.org/) is an open-source C++ library for finite element discretizations, developed mainly at Lawrence Livermore National Laboratory (LLNL). It is released under the BSD-3-Clause license. Its name stands for "Modular Finite Element Methods." The library is designed for high-order methods, scalable parallel computing, and, more recently, GPU-accelerated computation on exascale-class machines. It is used both as a research platform for new discretization methods and as the foundation for production simulation codes in electromagnetics, fluid dynamics, solid mechanics, and related fields.
+
+[MFEM on GitHub](https://github.com/mfem/mfem)
 
 ## Design Philosophy
 
